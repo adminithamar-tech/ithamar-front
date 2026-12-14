@@ -1,0 +1,8 @@
+# Página temporal "En construcción" mientras se migra el proyecto.
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
