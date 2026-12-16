@@ -466,7 +466,7 @@ header.scrolled .topbar{display:none}
 /* ===== GUÍA "¿QUÉ ESTÁS BUSCANDO HOY?" ===== */
 .nw{white-space:nowrap}
 .finder{background:rgba(252,249,244,.5)}
-.need-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
+.need-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:46px;max-width:1040px;margin-left:auto;margin-right:auto}
 .need{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:6px;padding:22px 22px 40px;border:1px solid var(--hair);border-radius:4px;background:rgba(252,249,244,.82);backdrop-filter:blur(8px);transition:border-color .4s,transform .4s,box-shadow .4s}
 .need b{font-family:var(--serif);font-weight:500;font-size:1.3rem;line-height:1.2;color:var(--ciruela)}
 .need span{font-size:.86rem;color:var(--tenue);line-height:1.5}
@@ -580,7 +580,7 @@ header.scrolled .topbar{display:none}
 .pol-list summary::after{margin-left:auto}
 .emp-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:3px;margin-bottom:18px}
 
-@media(max-width:1000px){.need-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:1000px){.need-grid{grid-template-columns:1fr 1fr}.need-grid>.need:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:900px){
   .item{grid-template-columns:110px 1fr;gap:16px}
   .it-img{border-radius:60px 60px 3px 3px}
