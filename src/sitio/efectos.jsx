@@ -39,7 +39,7 @@ export function FondoVivo() {
         const y = ((((o.y + Math.cos(t * o.sp * 1.3 + o.ph) * 0.1 - my * o.d * 0.35 - sy * o.d) % 1.2) + 1.2) % 1.2) * H - H * 0.1;
         const R = o.r * Math.max(W, H) * (1 + 0.08 * Math.sin(t * 0.0004 + o.ph));
         const g = ctx.createRadialGradient(x, y, 0, x, y, R);
-        g.addColorStop(0, `rgba(${col},.55)`); g.addColorStop(0.55, `rgba(${col},.18)`); g.addColorStop(1, `rgba(${col},0)`);
+        g.addColorStop(0, `rgba(${col},.42)`); g.addColorStop(0.55, `rgba(${col},.14)`); g.addColorStop(1, `rgba(${col},0)`);
         ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, R, 0, 6.283); ctx.fill();
       }
       const lx = lmx * W, ly = lmy * H, LR = Math.max(W, H) * 0.32;

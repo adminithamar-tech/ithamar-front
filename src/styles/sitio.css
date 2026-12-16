@@ -2,14 +2,15 @@
   --crema:#F6F0E7;      /* fondo principal */
   --crema2:#EEE6DA;     /* fondo secciones alternas */
   --marfil:#FCF9F4;     /* tarjetas */
-  --ciruela:#45334F;    /* texto principal / footer */
-  --violeta:#7A5E96;
+  --ciruela:#3D2B48;    /* texto principal / footer (oscurecido para contraste sobre el fondo animado) */
+  --violeta:#654882;
   --amatista:#9C84B5;
   --orquidea:#B48AAE;   /* orquídea algo más profunda para contraste en crema */
   --lavanda:#E7D9F3;
-  --oro:#6F7F63;
-  --texto:#45334F;
-  --tenue:#6B5C74;
+  --oro:#3F4C36;
+  --salvia:#3F4C36;
+  --texto:#3A2944;
+  --tenue:#4F4058;
   --borde:rgba(122,94,150,.16);
   --linea:linear-gradient(90deg,#9C84B5 0%,#B9A3CC 25%,#D6B9CF 50%,#E8D3CC 70%,#B7C4AE 100%);
   --serif:'Cormorant Garamond',Georgia,serif;
@@ -153,7 +154,7 @@ nav a:hover::after{width:100%}
 .form .full{grid-column:1/-1}
 .form input,.form textarea{width:100%;padding:15px 18px;border-radius:14px;border:1px solid var(--borde);background:var(--crema);color:var(--texto);font-family:var(--sans);font-size:.95rem;font-weight:300}
 .form input:focus,.form textarea:focus{outline:none;border-color:var(--violeta)}
-.form ::placeholder{color:#9A88A8}
+.form ::placeholder{color:#7D6C88}
 .summary{background:var(--crema);border-radius:16px;padding:20px 24px;margin-top:20px;font-size:.92rem;border-left:3px solid var(--violeta)}
 .summary b{color:var(--violeta);font-weight:500}
 .nav-btns{display:flex;justify-content:space-between;margin-top:30px;gap:12px}
@@ -185,7 +186,7 @@ footer{background:var(--crema2);padding:70px 0 30px;border-top:1px solid var(--b
 footer h4{font-family:var(--sans);font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--oro);margin-bottom:16px;font-weight:400}
 footer li{list-style:none;margin-bottom:8px;color:var(--tenue);font-size:.92rem}
 footer a:hover{color:var(--violeta)}
-.copy{margin-top:50px;padding-top:24px;border-top:1px solid var(--borde);font-size:.8rem;color:#8a7898;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.copy{margin-top:50px;padding-top:24px;border-top:1px solid var(--borde);font-size:.8rem;color:var(--tenue);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:linear-gradient(120deg,var(--violeta),#B79AC8);display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(122,94,150,.6);transition:.3s}
 .wa-float:hover{transform:scale(1.08)}
 /* EXPERIENCIA */
@@ -459,7 +460,7 @@ header.scrolled .topbar{display:none}
 .promo-pill:hover{transform:scale(1.07)}
 .promo-pill b{font-family:var(--serif);font-size:1.35rem;font-weight:500;line-height:1;font-variant-numeric:lining-nums}
 .promo-pill span{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase}
-.admin-link{color:#8a7898;font-size:.78rem;border-bottom:1px dotted rgba(122,94,150,.4)}
+.admin-link{color:var(--tenue);font-size:.78rem;border-bottom:1px dotted rgba(122,94,150,.4)}
 .admin-link:hover{color:var(--violeta)}
 @media(max-width:600px){.topbar{font-size:.66rem;gap:6px;padding:7px 10px}.topbar u{font-size:.6rem}.promo-pill{width:56px;height:56px;left:16px;bottom:16px}}
 /* ===== GUÍA "¿QUÉ ESTÁS BUSCANDO HOY?" ===== */
